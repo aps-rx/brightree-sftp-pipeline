@@ -1,0 +1,10 @@
+# Ignore the secret credentials file
+.env
+
+# Ignore the downloaded Brightree CSV files
+staging_files/
+data/
+
+# Ignore standard Python background files
+__pycache__/
+*.pyc
